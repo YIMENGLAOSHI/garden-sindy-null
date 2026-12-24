@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 15 次提交 · **千界花园 I6 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-sindy-null/commits/main) · **千界花园 I6 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 物理规律发现的自欺点：把过拟合项当物理项。本仓把 SINDy 判据制度化为**代理数据对照**：打乱代理（破坏时间结构）与相位随机化代理（保留功率谱、破坏非线性相位关系）上运行同一发现流程，若同样「发现」出相同数量的物理项，则判 null。
 
@@ -45,7 +45,7 @@ python3 tools/surrogate.py
 
 | 项目 | 关系 |
 |---|---|
-| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | null 结果输出 |
-| [garden-leakcheck](https://github.com/yimeng2026/garden-leakcheck) | 数据可信前置门 |
+| [garden-null-registry](https://github.com/YIMENGLAOSHI/garden-null-registry) | null 结果输出 |
+| [garden-leakcheck](https://github.com/YIMENGLAOSHI/garden-leakcheck) | 数据可信前置门 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
